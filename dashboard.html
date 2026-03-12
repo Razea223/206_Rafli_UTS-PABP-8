@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/app.js"></script>
+</head>
+<body onload="loadTable()">
+<div class="container">
+<h2>Dashboard Mahasiswa</h2>
+<div class="menu">
+<a class="btn-tambah" href="tambah.html">Tambah Mahasiswa</a>
+<a class="btn-refresh" href="dashboard.html">Refresh</a>
+<a class="btn-logout" onclick="logout()">Logout</a>
+</div>
+<table>
+<tr>
+<th>NIM</th>
+<th>Nama</th>
+<th>Jurusan</th>
+<th>Email</th>
+<th>Aksi</th>
+</tr>
+<tbody id="tbody"></tbody>
+</table>
+</div>
+</body>
+</html>
